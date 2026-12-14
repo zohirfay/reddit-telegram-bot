@@ -1,6 +1,6 @@
 # Free hosting with GitHub Actions
 
-GitHub runs the bot for free every 10 minutes, so your PC doesn't need to be on.
+GitHub runs the bot for free every 5 minutes, so your PC doesn't need to be on.
 You need a free GitHub account (github.com). Takes about 10 minutes.
 
 ## 1. Make the Telegram bot (if you haven't yet)
@@ -28,7 +28,7 @@ In the repo: **Settings → Secrets and variables → Actions → New repository
 ## 4. Start it
 1. Open the **Actions** tab. If asked, click **I understand my workflows, go ahead and enable them**.
 2. Click **Reddit to Telegram → Run workflow**. The first run only remembers the current posts (so you're not flooded).
-3. From then on, new posts arrive in Telegram about every 10 minutes.
+3. From then on, new posts arrive in Telegram about every 5 minutes.
 
 ## Troubleshooting
 - **Nothing arrives:** open the latest run in the Actions tab and read the "Run python bot.py --once" step.
