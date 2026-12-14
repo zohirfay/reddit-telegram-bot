@@ -140,7 +140,7 @@ def main():
         sys.exit("Set TELEGRAM_CHAT_ID in .env (run: python bot.py --chat-id).")
 
     seen = load_seen()
-    first_run = not SEEN_FILE.exists()
+    first_run = not seen
     print(f"Watching {', '.join('r/' + s for s in SUBREDDITS)} every {POLL_MINUTES:g} min")
 
     while True:
